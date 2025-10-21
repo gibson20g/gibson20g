@@ -1,4 +1,4 @@
-### Oi, sou Gabriel 👋
+### OLA, sou Gabriel 👋
 
 
 <div>
